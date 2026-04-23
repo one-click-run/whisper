@@ -1,0 +1,6 @@
+openai-whisper
+gradio
+torch
+torchvision
+torchaudio
+setuptools-rust
